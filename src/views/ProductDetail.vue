@@ -161,7 +161,7 @@ export default {
       total: 0,
       totalPrice: 0,
     };
-  },
+  },  
   methods: {
     getCurrencyFormat(price) {
       // krw
@@ -173,6 +173,7 @@ export default {
     },
     calculatePrice(qty) {
       this.total += qty;
+      this.totalPrice = this.productDetail.product_price*this.total
       console.log(this.total);
     },
   },
